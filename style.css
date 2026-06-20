@@ -1,0 +1,390 @@
+/*
+<i class="fa-solid fa-trash" style="color: #890101;"></i>
+<i class="fa-solid fa-book" style="color: #74C0FC;"></i>
+<i class="fa-solid fa-pen" style="color: #FFD43B;"></i>
+<i class="fa-solid fa-circle-xmark" style="color: #890101;"></i>
+<i class="fa-solid fa-exclamation" style="color: #890101;></i>
+*/
+
+/*
+//./icons/pencil-svgrepo-com.svg
+//./icons/trash-bin-2-svgrepo-com.svg
+*/
+
+:root {
+    --main-Blue:#0c7d99;
+}
+:root {
+    --main-gray:gray;
+}
+:root {
+    --main-lightgray:lightgray;
+}
+:root {
+    --main-white:white;
+}
+:root {
+    --main-red:#890101;
+}
+:root{
+    --main-yellow:rgb(255, 255, 8);
+}
+:root
+{
+    --main-DarkBlue:rgb(8, 8, 118);
+}
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+*
+{
+    padding: 0px;
+    margin: 0px; 
+}
+body
+{
+    height: auto;
+    width: auto;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    
+}  
+::-webkit-scrollbar
+{
+    width: 10px;
+}
+::-webkit-scrollbar-track
+{
+    box-shadow: inset 0px 0px 15px var(--main-gray); 
+}
+::-webkit-scrollbar-thumb
+{
+    background: var(--main-Blue);
+}
+
+.container
+{
+    display: 80%;
+    height: 50vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0vw 0vw;
+    gap: 3vw;
+
+    h1
+    {
+        text-align: center;
+    }
+}
+
+.inputContainer
+{
+    
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 2vw 2vw;
+    border: 2px solid var(--main-lightgray);
+    border-radius: 2vw;
+
+}
+
+.inputContainerContent
+{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    div
+    {
+        width: 100%;
+        display: flex;
+    }
+
+    img
+    {
+        color: var(--main-white);
+        display: inline;
+        width: 1.2vw;
+        border-radius: 0.5vw;
+        padding: 0.8vw;
+        background-color: var(--main-Blue);
+    }
+    
+
+    input
+    {
+        width: 100%;
+        font-size: 1vw;
+        border: 1px solid var(--main-Blue);
+        border-radius: 0.5vw;
+        outline: none;
+        padding: 0.5vw 0 0.5vw 1vw;
+        background-color: var(--main-white);
+    }
+
+    #inputNote
+    {
+        display: none;
+        color: var(--main-red);
+    }
+
+    button
+    {
+        width: 100%;
+        padding: 0.8vw 0 0.8vw 0;
+        color: var(--main-white);
+        background-color: var(--main-Blue);
+        border: none;
+        border-radius: 0.5vw;
+    }
+
+
+}
+
+.listContainer
+{
+    width: 83.5%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5vw;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 0.2vw;
+
+    .tabsContainer
+    {
+        width: 100%;
+        display: flex;
+        gap: 1em;
+    }
+    .tabButton
+    {
+        width: 100%;
+        padding: 0.8vw 0 0.8vw 0vw;
+        color: var(--main-white);
+        background-color: var(--main-Blue);
+        border: none;
+        border-radius: 0.5vw;
+
+    }
+    .hoverEffect
+    {
+    background-color: rgb(53, 53, 158);
+    
+    }
+
+    .icons
+    {
+        display:flex;
+        gap:0.5vw;
+
+        img
+        {
+            width:1vw;
+            gap:0.5vw;
+            cursor:pointer;
+        }
+    }
+
+    .scrollContainer
+    {
+        width: 100%;
+        max-height: 50%;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5vw;
+        overflow-y: auto;
+    }
+    #noTasksHeader
+    {
+        text-align: center;
+        display: none;
+    }
+
+    .deleteContainer
+    {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        gap: 1vw;
+    }
+    .deleteButton
+    {
+        width: 100%;
+        padding: 0.8vw 0 0.8vw 0;
+        background-color: var(--main-red);
+        color: var(--main-white);
+        border: none;
+        border-radius: 0.5vw;
+    }
+
+}
+
+
+/**/
+.task
+{
+
+   
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5vw;
+    border: 2px solid var(--main-lightgray);
+    border-radius: 0.5vw;
+}
+
+.taskParagraphCrossed
+{
+    color: var(--main-red);
+    text-decoration: line-through  black;
+}
+
+.icons
+{
+    display: flex;
+    gap: 0.5vw;
+
+    img
+    {
+        width: 1vw;
+        gap: 0.5vw;
+        cursor: pointer;
+    }
+   
+}
+
+
+/*.hoverEffect
+{
+   background-color: rgb(8, 8, 118) !important;
+   
+}*/
+
+/*alter*/
+.alert
+{
+    height: 100%;
+    width: 100%;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 6969;
+}
+.alertContent
+{
+    width: 26vw;
+    height: 15vw;
+    display: flex;
+    padding: 2vw;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2vw;
+    border-radius: 1vw;
+    background-color: var(--main-white);
+
+    h1
+    {
+        font-size: 1.25vw;
+        text-align: center;
+    }
+    div
+    {
+        display: flex;
+        gap: 2vw;
+    }
+    div button
+    {   
+        padding: 0.5vw 2vw;
+        border: none;
+        border-radius: 0.5vw;
+        color: var(--main-white);
+    }
+
+    #confirmOpreationButton
+    {
+        background-color: var(--main-Blue);
+    }
+
+     #cancelOpreationButton
+    {
+        background-color: var(--main-red);
+    }
+
+}
+
+.alertEdit
+{
+    height: 100%;
+    width: 100%;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 8000;
+}
+
+.alertEditContent
+{
+    width: 26vw;
+    height: 15vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.2vw;
+    border-radius: 1vw;
+    background-color:var(--main-white);
+
+    input
+    {
+        padding: 0.8vw 6vw 0.8vw 1vw; 
+        border: 1px solid black;
+        border-radius: 0.5vw;
+        outline: none; 
+    }
+
+    div
+    {
+        display: flex;
+        gap: 1vw; 
+    }
+
+    div button
+    {  
+        padding: 0.5vw 2vw;
+        border: none;
+        color: var(--main-white);
+    }
+    .alertEditConfirmButton
+    {
+        background-color:var(--main-Blue);
+        color: var(--main-white);
+        border-radius: 0.5vw;
+    }
+
+    #cancelOpreationButtonEdit
+    {
+        background-color: var(--main-red);
+        border-radius: 0.5vw;
+    }
+
+    #inputEditNote
+    {
+        display: none;
+        color: var(--main-red);
+        font-size: 1vw;
+        text-align: center;
+    }
+
+}
